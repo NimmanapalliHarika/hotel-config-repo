@@ -1,5 +1,5 @@
 server:
-  port: 5577   
+  port: 8888 
 spring:
   application:
-    name: External-Configuration
+    name: hotel-config-server
